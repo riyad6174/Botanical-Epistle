@@ -349,24 +349,30 @@
 @layer utilities {
   .text-display-lg {
     font-family: var(--font-heading);
-    font-size: var(--text-display-lg);
-    font-weight: 700;
-    line-height: var(--leading-display-lg);
-    letter-spacing: var(--tracking-display-lg);
-  }
-
-  .text-display-lg-mobile {
-    font-family: var(--font-heading);
     font-size: var(--text-display-lg-mobile);
     font-weight: 700;
     line-height: var(--leading-display-lg-mobile);
+    letter-spacing: var(--tracking-display-lg);
+  }
+
+  @media (min-width: 768px) {
+    .text-display-lg {
+      font-size: var(--text-display-lg);
+      line-height: var(--leading-display-lg);
+    }
   }
 
   .text-headline-md {
     font-family: var(--font-heading);
-    font-size: var(--text-headline-md);
+    font-size: 24px;
     font-weight: 600;
-    line-height: var(--leading-headline-md);
+    line-height: 1.3;
+  }
+
+  @media (min-width: 768px) {
+    .text-headline-md {
+      font-size: var(--text-headline-md);
+    }
   }
 
   .text-headline-sm {
@@ -407,37 +413,61 @@
 
   .text-script {
     font-family: var(--font-script);
-    font-size: 28px;
+    font-size: 22px;
     font-weight: 600;
     line-height: 1.5;
   }
 
   .text-script-sm {
     font-family: var(--font-script);
-    font-size: 22px;
+    font-size: 18px;
     font-weight: 400;
     line-height: 1.5;
   }
 
   .text-script-lg {
     font-family: var(--font-script);
-    font-size: 40px;
+    font-size: 28px;
     font-weight: 700;
     line-height: 1.3;
   }
 
   .text-body-xl {
     font-family: var(--font-body);
-    font-size: 17px;
+    font-size: 16px;
     font-weight: 400;
     line-height: 1.6;
   }
 
   .text-script-xl {
     font-family: var(--font-script);
-    font-size: 36px;
+    font-size: 26px;
     font-weight: 700;
     line-height: 1.3;
+  }
+
+  @media (min-width: 768px) {
+    .text-script {
+      font-size: 28px;
+    }
+    .text-script-sm {
+      font-size: 22px;
+    }
+    .text-script-lg {
+      font-size: 34px;
+    }
+    .text-body-xl {
+      font-size: 18px;
+    }
+    .text-script-xl {
+      font-size: 36px;
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .text-script-lg {
+      font-size: 40px;
+    }
   }
 
   .animate-fade-in-up {

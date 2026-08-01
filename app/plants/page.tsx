@@ -107,7 +107,7 @@ export default function PlantsPage() {
 
       <main className="max-w-container-max mx-auto px-margin-desktop py-16">
         <div className="text-center mb-16 animate-fade-in-up">
-          <h1 className="text-display-lg text-display-lg-mobile font-heading text-primary mb-4">All Plants</h1>
+          <h1 className="text-display-lg font-heading text-primary mb-4">All Plants</h1>
           <p className="text-script text-secondary">Discover our complete collection of curated botanical treasures</p>
         </div>
 

@@ -3,20 +3,19 @@
 import Link from "next/link";
 
 const quickLinks = [
-  { label: "Home", href: "#" },
-  { label: "Shop Plants", href: "#" },
-  { label: "Plant Gift Box", href: "#" },
-  { label: "Plant Stories", href: "#" },
-  { label: "About Us", href: "#" },
-  { label: "Contact Us", href: "#" },
+  { label: "Home", href: "/" },
+  { label: "Shop Plants", href: "/plants" },
+  { label: "Plant Stories", href: "/stories" },
+  { label: "About Us", href: "/about" },
+  { label: "Contact Us", href: "/about" },
 ];
 
 const customerService = [
-  { label: "My Account", href: "#" },
-  { label: "Order Tracking", href: "#" },
-  { label: "Shipping & Delivery", href: "#" },
-  { label: "Returns & Refunds", href: "#" },
-  { label: "FAQs", href: "#" },
+  { label: "My Account", href: "/checkout" },
+  { label: "Order Tracking", href: "/checkout" },
+  { label: "Shipping & Delivery", href: "/about" },
+  { label: "Returns & Refunds", href: "/about" },
+  { label: "FAQs", href: "/about" },
 ];
 
 const socialLinks = [

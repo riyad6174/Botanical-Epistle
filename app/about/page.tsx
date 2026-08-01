@@ -5,7 +5,7 @@ export default function AboutPage() {
     <div className="min-h-screen bg-background">
       <main className="max-w-container-max mx-auto px-margin-desktop py-24">
         <div className="text-center mb-20 animate-fade-in-up">
-          <h1 className="text-display-lg text-display-lg-mobile font-heading text-primary mb-6">About The Botanical Epistle</h1>
+          <h1 className="text-display-lg font-heading text-primary mb-6">About The Botanical Epistle</h1>
           <p className="text-script text-secondary max-w-2xl mx-auto">
             We don't just sell plants. We share their stories and help nature deliver its message.
           </p>

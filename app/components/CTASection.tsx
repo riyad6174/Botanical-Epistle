@@ -26,7 +26,7 @@ export default function CTSection() {
         </span>
         <h2
           id='cta-heading'
-          className='text-display-lg text-display-lg-mobile font-heading font-bold text-white mb-6'
+          className='text-display-lg font-heading font-bold text-white mb-6'
         >
           Bring Nature Home Today
         </h2>
@@ -37,13 +37,13 @@ export default function CTSection() {
         <div className='flex flex-wrap justify-center gap-4'>
           <Link
             href='/plants'
-            className='bg-white text-primary font-body font-medium text-label-md uppercase tracking-widest px-10 py-4 rounded-none hover:bg-white/90 transition-colors duration-200 active:scale-95'
+            className='bg-white text-primary font-body font-medium text-label-md uppercase tracking-widest px-6 sm:px-10 py-3 sm:py-4 rounded-none hover:bg-white/90 transition-colors duration-200 active:scale-95 text-sm sm:text-base'
           >
             SHOP PLANTS
           </Link>
           <Link
             href='/stories'
-            className='border-2 border-white text-white font-body font-medium text-label-md uppercase tracking-widest px-10 py-4 rounded-none hover:bg-white hover:text-primary transition-colors duration-200 active:scale-95'
+            className='border-2 border-white text-white font-body font-medium text-label-md uppercase tracking-widest px-6 sm:px-10 py-3 sm:py-4 rounded-none hover:bg-white hover:text-primary transition-colors duration-200 active:scale-95 text-sm sm:text-base'
           >
             READ STORIES
           </Link>

@@ -42,7 +42,7 @@ export default function GiftCTA() {
           </p>
           <Link
             href='/plants'
-            className='inline-block bg-white text-primary font-body font-medium text-label-md uppercase tracking-widest px-10 py-4 rounded-none hover:bg-white/90 transition-colors duration-200 active:scale-95'
+            className='inline-block bg-white text-primary font-body font-medium text-label-md uppercase tracking-widest px-6 sm:px-10 py-3 sm:py-4 rounded-none hover:bg-white/90 transition-colors duration-200 active:scale-95'
             style={{ animationDelay: '300ms' }}
           >
             EXPLORE GIFT BOX

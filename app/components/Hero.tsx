@@ -36,12 +36,12 @@ export default function Hero() {
           aria-hidden='true'
         ></div>
       </div>
-      <div className='relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-on-primary animate-fade-in-up'>
-        <div className='flex flex-col lg:flex-row items-center justify-between gap-12 min-h-[calc(100vh-100px)]'>
+      <div className='relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-on-primary animate-fade-in-up py-24 md:py-0'>
+        <div className='flex flex-col lg:flex-row items-center justify-between gap-8 lg:gap-12 min-h-[60vh] lg:min-h-[calc(100vh-100px)]'>
           <div className='max-w-2xl lg:max-w-none text-center lg:text-left'>
             <h1
               id='hero-heading'
-              className='text-display-lg text-display-lg-mobile font-heading font-bold mb-6 leading-tight text-white'
+              className='text-display-lg font-heading font-bold mb-6 leading-tight text-white'
             >
               Every Plant is a Letter from Nature.
             </h1>
@@ -56,7 +56,7 @@ export default function Hero() {
             </div>
           </div>
           <div
-            className='flex-shrink-0 w-48 h-48 lg:w-64 lg:h-64 rounded-lg overflow-hidden border-2 border-on-primary/20 animate-fade-in-up'
+            className='flex-shrink-0 w-48 h-48 lg:w-64 lg:h-64 rounded-lg overflow-hidden border-2 border-on-primary/20 animate-fade-in-up relative'
             style={{ animationDelay: '300ms' }}
           >
             <Image
