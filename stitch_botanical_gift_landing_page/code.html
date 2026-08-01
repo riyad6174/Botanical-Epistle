@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="en" style=""><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Botanical Epistle | Every Plant is a Letter from Nature</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&amp;family=Poppins:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-variant": "#e3e3df",
+                        "on-secondary-container": "#636561",
+                        "on-primary-fixed-variant": "#2e4d37",
+                        "surface-container-low": "#f4f4f0",
+                        "secondary-fixed-dim": "#c6c7c2",
+                        "tertiary-container": "#2c3c00",
+                        "on-surface-variant": "#424842",
+                        "tertiary-fixed": "#ccf078",
+                        "error": "#ba1a1a",
+                        "primary-fixed-dim": "#accfb2",
+                        "on-primary-fixed": "#01210e",
+                        "tertiary": "#1a2500",
+                        "on-tertiary-container": "#8bab3d",
+                        "surface": "#faf9f6",
+                        "on-error": "#ffffff",
+                        "tertiary-fixed-dim": "#b0d360",
+                        "surface-bright": "#faf9f6",
+                        "inverse-primary": "#accfb2",
+                        "on-tertiary-fixed-variant": "#394d00",
+                        "on-background": "#1a1c1a",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-fixed": "#151f00",
+                        "inverse-surface": "#2f312f",
+                        "secondary": "#5d5f5b",
+                        "outline-variant": "#c2c8c0",
+                        "on-primary": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "primary-fixed": "#c7eccd",
+                        "on-surface": "#1a1c1a",
+                        "inverse-on-surface": "#f1f1ed",
+                        "background": "#faf9f6",
+                        "on-secondary-fixed-variant": "#454744",
+                        "on-tertiary": "#ffffff",
+                        "primary": "#072714",
+                        "surface-tint": "#46664e",
+                        "outline": "#727972",
+                        "surface-dim": "#dadad6",
+                        "on-secondary": "#ffffff",
+                        "primary-container": "#1e3d28",
+                        "secondary-fixed": "#e2e3de",
+                        "secondary-container": "#e2e3de",
+                        "surface-container-high": "#e8e8e4",
+                        "surface-container": "#eeeeea",
+                        "on-secondary-fixed": "#1a1c19",
+                        "surface-container-highest": "#e3e3df",
+                        "on-primary-container": "#86a88d",
+                        "error-container": "#ffdad6"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "margin-desktop": "64px",
+                        "unit": "8px",
+                        "container-max": "1280px",
+                        "margin-mobile": "16px",
+                        "gutter": "24px"
+                    },
+                    "fontFamily": {
+                        "body-md": ["Poppins"],
+                        "body-lg": ["Poppins"],
+                        "display-lg": ["Playfair Display"],
+                        "headline-sm": ["Playfair Display"],
+                        "label-sm": ["Poppins"],
+                        "display-lg-mobile": ["Playfair Display"],
+                        "label-md": ["Poppins"],
+                        "headline-md": ["Playfair Display"]
+                    },
+                    "fontSize": {
+                        "body-md": ["16px", {"lineHeight": "1.5", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                        "display-lg": ["56px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-sm": ["24px", {"lineHeight": "1.4", "fontWeight": "500"}],
+                        "label-sm": ["12px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                        "display-lg-mobile": ["36px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                        "label-md": ["14px", {"lineHeight": "1.2", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                        "headline-md": ["32px", {"lineHeight": "1.3", "fontWeight": "600"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .hero-gradient {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.4) 0%, rgba(0,0,0,0.2) 50%, rgba(0,0,0,0.5) 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-fixed selection:text-on-primary-fixed">
+<!-- TopNavBar -->
+<header class="docked full-width top-0 absolute backdrop-blur-md bg-black/10 flex justify-between items-center w-full px-margin-desktop py-4 z-50">
+<div class="flex items-center gap-8">
+<h1 class="text-headline-sm font-headline-sm font-bold text-on-primary">The Botanical Epistle</h1>
+<nav class="hidden lg:flex items-center gap-6">
+<a class="text-label-md font-label-md text-on-primary/80 hover:text-on-primary transition-colors transition-opacity" href="#">Shop Plants</a>
+<a class="text-label-md font-label-md text-on-primary/80 hover:text-on-primary transition-colors transition-opacity" href="#">Plant Gift Box</a>
+<a class="text-label-md font-label-md text-on-primary/80 hover:text-on-primary transition-colors transition-opacity" href="#">Rare &amp; Imported</a>
+<a class="text-label-md font-label-md text-on-primary/80 hover:text-on-primary transition-colors transition-opacity" href="#">Plant Stories</a>
+<a class="text-label-md font-label-md text-on-primary/80 hover:text-on-primary transition-colors transition-opacity" href="#">About Us</a>
+</nav>
+</div>
+<div class="flex items-center gap-4 text-on-primary">
+<button class="p-2 hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined">search</span>
+</button>
+<button class="p-2 hover:opacity-80 transition-opacity active:scale-95 duration-150">
+<span class="material-symbols-outlined">shopping_bag</span>
+</button>
+<button class="lg:hidden p-2">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center overflow-hidden py-10">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover" data-alt="A cinematic, wide-angle photograph of a lush indoor garden with massive Monstera deliciosa and Fiddle Leaf Fig plants. Soft sunlight filters through large windows, creating a peaceful, gallery-like atmosphere with organic shadows. The color palette is dominated by deep forest greens and soft cream walls, embodying a premium and tranquil botanical sanctuary." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBmFmPhsJGc6R5ZePBEJA8LL3dW6cEixfQwbFb3bhzbCUw14rzZmdfLfueWgulYMpcY3hnoHvBK7z_h2jXkiMolRdGAW9vaZONprGG32T3gI46HD1dp2_ZS6o4meYleyDRlvdIQkPb2tfkRMw0hWYTgFfC72wvY0JoXnJi5yu_l1ioS3kTweDlfiSezPbcZ51-F0BT5j9Q-R2u04-CWS5W-IBzu04hRA5ThAqdGR0FbEGck9MKKLMke"/>
+<div class="absolute inset-0 hero-gradient"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-on-primary">
+<div class="max-w-2xl">
+<h2 class="font-display-lg text-display-lg md:text-display-lg mb-6 leading-tight">Every Plant is a Letter from Nature.</h2>
+<p class="font-body-lg text-body-lg mb-10 text-on-primary/90">Discover plants that bring beauty, meaning, and memories into your life. Carefully curated specimens shipped directly to your sanctuary.</p>
+<div class="flex flex-wrap gap-4 transition-all duration-700 opacity-100 translate-y-0">
+<button class="px-8 py-4 bg-primary text-on-primary font-label-md rounded-none hover:opacity-90 transition-all active:scale-95">Explore Plants</button>
+<button class="px-8 py-4 border border-on-primary text-on-primary font-label-md rounded-none hover:bg-on-primary hover:text-primary transition-all active:scale-95">Gift a Plant</button>
+</div>
+</div>
+</div>
+<!-- Trust Badges -->
+<div class="absolute bottom-12 left-0 w-full z-10 px-margin-desktop">
+<div class="max-w-container-max mx-auto grid grid-cols-2 md:grid-cols-4 gap-gutter text-on-primary/80">
+<div class="flex items-center gap-3 transition-all duration-700 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-2xl">redeem</span>
+<span class="text-label-sm uppercase tracking-widest">Meaningful Gifts</span>
+</div>
+<div class="flex items-center gap-3 transition-all duration-700 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-2xl">verified</span>
+<span class="text-label-sm uppercase tracking-widest">Premium Quality</span>
+</div>
+<div class="flex items-center gap-3 transition-all duration-700 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-2xl">local_shipping</span>
+<span class="text-label-sm uppercase tracking-widest">Safe Delivery</span>
+</div>
+<div class="flex items-center gap-3 transition-all duration-700 opacity-100 translate-y-0">
+<span class="material-symbols-outlined text-2xl">eco</span>
+<span class="text-label-sm uppercase tracking-widest">Care Support</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Find the Perfect Plant (Categories) -->
+<section class="py-24 bg-surface px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="text-center mb-16">
+<h3 class="font-headline-md text-headline-md mb-4">Find the Perfect Plant</h3>
+<p class="font-body-md text-secondary">For every space. For every story. For every you.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Category 1 -->
+<div class="group cursor-pointer transition-all duration-700 opacity-100 translate-y-0">
+<div class="aspect-[3/4] overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A studio photograph of a lush Indoor Plant with vibrant green leaves in a minimalist ceramic pot. The lighting is soft and natural against a clean linen background, emphasizing the organic texture of the plant. The aesthetic is high-end editorial, focused on tranquility and botanical elegance." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD6dBLHXhLNGrMoRqf0IYHaDp-N-9I4ghvtXEMoYgyGmKWUud-Sk5LI74g8HNScwJTaR-IDdsIsqTij6Ps4qKphLvJUeHFkZY0cODqrMa8X0WaeVWFoRJ4m2qTOWvoynAsbiIs2DcATFOCQcfnqEt-HHBLXXin-joNfgJRUDh2O5jUHXAJQfeuaF0oFXN-b756RFjyORosIC7rky65I5qnD7yccb7nZt_pD82Zuxl9yckabbGUYbNW7"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Indoor Plants</h4>
+<p class="font-body-md text-secondary">Bring nature inside</p>
+</div>
+<!-- Category 2 -->
+<div class="group cursor-pointer transition-all duration-700 opacity-100 translate-y-0">
+<div class="aspect-[3/4] overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A striking Sansevieria plant with tall, architectural leaves arranged in a modern interior setting. Bright, clear lighting highlights the patterns on the leaves. The setting is a minimalist room with warm cream tones and natural textures, creating a healthy and airy environment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAY2LZIdk6ghTnURfiuCInohwjW0x_yw92bKmUi6fKapUUH7xgy-VX89O5O2_P_TU5UwG64Bb9TOFcs264vvnurWUILcWztgtFzy6wIR2p_Rw9rv1MkqyIaBobGfnCoWP-qqhp51QUDZlKq_WnCtfS3A8I7WynwS8F81wf13TtbYY9D8gqqb4OqjdvTssm_YEoMx9ZZe9mW2O6mdt-erqJdyZyxVa20uqZngeYZ92eiUFmugso4GxD1"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Air Purifying</h4>
+<p class="font-body-md text-secondary">Breathe fresh, live healthy</p>
+</div>
+<!-- Category 3 -->
+<div class="group cursor-pointer transition-all duration-700 opacity-100 translate-y-0">
+<div class="aspect-[3/4] overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A collection of small succulents and hardy indoor plants arranged on a rustic wooden shelf. The lighting is warm and golden, evoking a cozy and low-maintenance lifestyle. The color palette features earthy greens, browns, and soft creams in a premium lifestyle photography style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAOII4m9Woh9A9TbwSluxT4nz4U9PM49W1EFURNNAKBx_zPZpIA1ql3BFNTW7nhWGW6NNCI3BATSe6mTDSEG3BWn_AavEsrN4lpkv3mLKR1RxMrFL86lmrYx0_nDBxUmZS0infTfmUKgH8wncBfUI3uFtyG0x_zlajKBa27VASqUPdqTXJxSxv6cmJWK0DjryuAUjXp8_F3VPW_w7XBBBQdVJmFNZd3KQW564CXpKitJM4w-mhwmdFx"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Low Maintenance</h4>
+<p class="font-body-md text-secondary">Beautifully easy</p>
+</div>
+<!-- Category 4 -->
+<div class="group cursor-pointer transition-all duration-700 opacity-100 translate-y-0">
+<div class="aspect-[3/4] overflow-hidden mb-4 relative">
+<img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110" data-alt="A close-up photograph of a rare variegated Monstera Albo with stunning white and green leaves. The lighting is crisp and detailed, showcasing the unique biological patterns. The style is that of a high-end botanical gallery, focusing on exclusivity and rare natural beauty." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBurphHN1J2_XJLAa6OdfOauvtnhA9_LBKHQlK3ATarGzqbc1lkBp38IiZtqBEhyyKkWDEbDDfT8OMIFt9x-M2cnSYgwK7MgGJHihewweTksnsZN5XjpVL0B1Xjr_Ga9Y6I2kGbE-Ki2eYy_pVuFPCobtrCwIFnB19bZSri1Nc9wFdR2D1FLPId7KWsUc1EGd-XNPp0EJrrvNcZuArIrgC5xoJdFm18sy_gWTO3Lq2Pd1-6Z4sM85Rd"/>
+<div class="absolute inset-0 bg-primary/0 group-hover:bg-primary/10 transition-colors duration-300"></div>
+</div>
+<h4 class="font-headline-sm text-headline-sm text-primary">Rare &amp; Imported</h4>
+<p class="font-body-md text-secondary">Unique &amp; exclusive</p>
+</div>
+</div>
+<div class="mt-16 text-center">
+<button class="px-10 py-4 bg-primary text-on-primary font-label-md hover:opacity-90 transition-opacity active:scale-95">SHOP ALL PLANTS</button>
+</div>
+</div>
+</section>
+<!-- Plants as a Gift CTA -->
+<section class="relative min-h-[450px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img alt="Botanical Gift Boxes" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC2aGnda4oKPVwDtISYWgh1S0zXGR2wImK0yGPQOKZ_uuf6YACcUZaHPNabbPQrBBJIigah0bVNtXg7dDTIIkqqq0iPYrt6eOZKAA3AlPilVPcEQdHLrSFurFovuTavNbJDPeMrRCzPbjppOFt64UoL01CIyPf2I7k08v0moM-Jq4FHU93Pw36TFoAg9d_rl8mMdYXGDYMiRqQuJg8nZTIbhew9eXBsWjRMwssezNCrn3ql2Kk99CoBelEfg7bykcmmng"/>
+<div class="absolute inset-0 bg-black/30"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-on-primary">
+<div class="max-w-md">
+<span class="text-label-sm uppercase tracking-widest text-on-primary/90 mb-4 block">The Epistle Collection</span>
+<h3 class="font-headline-md text-headline-md mb-6">Plants as a Gift</h3>
+<p class="font-body-lg text-body-lg mb-8 text-on-primary/80 leading-relaxed">
+        Some gifts are beautiful for a moment. A plant is beautiful for a lifetime. Our signature gift boxes are designed to carry your most meaningful messages through the living language of nature.
+      </p>
+<button class="px-10 py-4 bg-primary text-on-primary font-label-md hover:opacity-90 transition-opacity active:scale-95 border border-on-primary/20">EXPLORE GIFT BOX</button>
+</div>
+</div>
+</section>
+<!-- Our Plant Gift Box (Feature) -->
+<section class="py-24 bg-surface-container-low px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+<!-- Left Side: Image -->
+<div class="relative group overflow-hidden">
+<img alt="Handcrafted Botanical Gift Box" class="w-full h-full aspect-[4/5] object-cover transition-transform duration-700 group-hover:scale-105" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBKasd7upfNJ8RdgIVxbM9dVtz6CMjZnYeLAmcylZdge0rTx_AoFYRK95HFLiz9L_SbpSA4WRvdZSJWW3-7RTPZOWFyy8to_0mVFa4unY6GdS7WBagXWCXy0HCRCTrcKC_BTZFR563uEuJsSRSbPliDivzoaQCxiGrvV4W8du1W8oOzQr0WqUyK0-MxKGurCIa6_VDTEP493Y5k4mD4yGqLhAGuvk4pL088AP89S-kXKbFqAGQESTIOd92YVBFXptfncg"/>
+<div class="absolute inset-0 border-[12px] border-white/10 pointer-events-none"></div>
+</div>
+<!-- Right Side: Content -->
+<div class="flex flex-col">
+<h3 class="font-headline-md text-headline-md text-primary mb-2">Our Plant Gift Box</h3>
+<p class="font-body-md text-secondary mb-12">Thoughtfully curated gifts for life's most meaningful moments.</p>
+<div class="space-y-10">
+<!-- Step 1 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary/5 text-primary group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">eco</span>
+</div>
+<div>
+<h4 class="font-label-md font-bold text-primary uppercase tracking-wide mb-1">Choose Your Plant</h4>
+<p class="font-body-md text-secondary text-sm">Select from our seasonal collection of indoor wonders, each carrying its own unique story and symbolism.</p>
+</div>
+</div>
+<!-- Step 2 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary/5 text-primary group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">edit_note</span>
+</div>
+<div>
+<h4 class="font-label-md font-bold text-primary uppercase tracking-wide mb-1">Add Your Message</h4>
+<p class="font-body-md text-secondary text-sm">Personalize your gift with a handwritten letter from the heart, perfectly paired with your botanical choice.</p>
+</div>
+</div>
+<!-- Step 3 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary/5 text-primary group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">redeem</span>
+</div>
+<div>
+<h4 class="font-label-md font-bold text-primary uppercase tracking-wide mb-1">Beautifully Packaged</h4>
+<p class="font-body-md text-secondary text-sm">Your plants are wrapped in sustainable linen and placed in our signature premium gift box with artisanal care.</p>
+</div>
+</div>
+<!-- Step 4 -->
+<div class="flex gap-6 group">
+<div class="flex-shrink-0 w-12 h-12 flex items-center justify-center bg-primary/5 text-primary group-hover:bg-primary group-hover:text-on-primary transition-all duration-300">
+<span class="material-symbols-outlined text-2xl">favorite</span>
+</div>
+<div>
+<h4 class="font-label-md font-bold text-primary uppercase tracking-wide mb-1">Delivered with Love</h4>
+<p class="font-body-md text-secondary text-sm">Sent via our specialized botanical courier to ensure your living gift arrives in perfect health and harmony.</p>
+</div>
+</div>
+</div>
+<div class="mt-12">
+<button class="px-10 py-4 bg-primary text-on-primary font-label-md hover:opacity-90 transition-all active:scale-95">DESIGN YOUR GIFT BOX</button>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Letters from Nature (Blog) -->
+<section class="py-24 bg-surface-container-lowest px-margin-desktop">
+<div class="max-w-container-max mx-auto">
+<div class="flex justify-between items-end mb-16">
+<div class="transition-all duration-700 opacity-100 translate-y-0">
+<h3 class="font-headline-md text-headline-md mb-4">Letters from Nature</h3>
+<p class="font-body-md text-secondary">Every plant has a story. Read them.</p>
+</div>
+<button class="hidden md:block px-8 py-3 border border-primary text-primary font-label-md hover:bg-primary hover:text-on-primary transition-all active:scale-95">READ PLANT STORIES</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Story 1 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="An artistic portrait of a Monstera Deliciosa plant in a sunlit corner. The shadows of the fenestrated leaves create dramatic patterns on a cream-colored wall. The aesthetic is sophisticated and editorial, highlighting the architectural beauty of the plant in a high-end residential setting." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBG_BzlojjaHBwhRp9GAnD10-YNkbUq4ouhdQaMsr_5CM3hzio5cGSy4_SvNS0NyxdD2RPb5XsijYN36hKCyYEFpCu9qn14xA5CjHMJaOwGSKrkklzQMpbeotCWi46TYvHyWfvKzLFYPa7vukrfnvFMYQOLUckEQ63OGLa5-R4q9WZmGHMidUjif8ON4x1uXVYgr98eEgAvTTRwXhRxse6eUzh25o_Nl_yAkTMb2wbij8NjmKYan0Of"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 group-hover:text-primary transition-colors">Monstera Deliciosa</h4>
+<p class="font-body-md text-secondary mb-4">A symbol of longevity and good fortune. The 'Swiss Cheese' plant is a testament to natural resilience.</p>
+<a class="text-label-sm uppercase tracking-widest text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</article>
+<!-- Story 2 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A serene Peace Lily with elegant white blooms placed against a soft, diffused dark green background. The lighting is moody and focused on the brilliant white spathes, evoking a sense of calm and harmony. The photography style is minimalist and high-contrast botanical art." src="https://lh3.googleusercontent.com/aida-public/AB6AXuALyjV4g26HANiO-Jm1S9zed-LVPu7MYzEH5gXywKycH9jHHvIgVjeMceJ1TjnvKBdhpSJbWlKlHQjf4hmEbBMAsVZM6UkRGoEbFIX5SBGljEUao6c-_ZmMYr0R0r7b09lMDwcXXr2MqHsgGZdDpQDk8HyzcOCWY0tdSZOgiIxaDtm9JGKlDtWxh6ee5lrvPFSdVEdpEzQlHb4tK75VHOlELUNkpZFr5Mk3TIAv2EU6AKV786SBAIQW"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 group-hover:text-primary transition-colors">Peace Lily</h4>
+<p class="font-body-md text-secondary mb-4">A plant that brings peace and harmony. Known for its elegant white spathes and air-purifying soul.</p>
+<a class="text-label-sm uppercase tracking-widest text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</article>
+<!-- Story 3 -->
+<article class="flex flex-col group cursor-pointer">
+<div class="aspect-square overflow-hidden mb-6">
+<img class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105" data-alt="A meticulously groomed Bonsai Tree in a traditional ceramic tray, positioned on a minimalist stone surface. The lighting is bright and clear, highlighting the intricate bark texture and tiny green leaves. The overall mood is zen-like, focused on patience and timeless botanical craftsmanship." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDUZ_2DJL4suCCW4-5W2Wg6TnXBTtIhZdRCzFI_Voz8WYJVzYKmtTMjfXlnvA_AWmYhcvVlD4i0jzrPhKa_syHSbEHZEdbZR3smOqYJ8gu7j_hXRMVsdlKPjeZuwNk3FqFKtxg93O1B_h96aP-NsrYDUtxNJETRocSNSMjrve76WE_bJP3RpnOkKvS1_Q38_rqE_N8KHLMpE2cW9ahGEZfy4dkjMOrRtengF1CN9Qkw99zFQa2OXt-o"/>
+</div>
+<h4 class="font-headline-sm text-headline-sm mb-2 group-hover:text-primary transition-colors">Bonsai Tree</h4>
+<p class="font-body-md text-secondary mb-4">Patience. Balance. Inner peace. The art of the miniature forest captured in a single living masterpiece.</p>
+<a class="text-label-sm uppercase tracking-widest text-primary flex items-center gap-2 group-hover:gap-4 transition-all" href="#">READ MORE <span class="material-symbols-outlined text-sm">arrow_forward</span></a>
+</article>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-primary text-on-primary">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-20 max-w-container-max mx-auto">
+<!-- Brand Column -->
+<div class="col-span-1">
+<h2 class="text-headline-md font-headline-md text-on-primary mb-4">The Botanical Epistle</h2>
+<p class="text-label-sm font-label-sm uppercase tracking-widest mb-6 opacity-70">A LETTER FROM NATURE</p>
+<p class="text-body-md font-body-md opacity-70 mb-8 max-w-xs">
+                    We don't just sell plants. We share their stories and help nature deliver its message.
+                </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 border border-on-primary/20 flex items-center justify-center hover:bg-on-primary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">share</span>
+</a>
+<a class="w-10 h-10 border border-on-primary/20 flex items-center justify-center hover:bg-on-primary hover:text-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-sm">photo_camera</span>
+</a>
+</div>
+</div>
+<!-- Quick Links -->
+<div class="col-span-1">
+<h4 class="text-label-md font-label-md uppercase tracking-widest mb-6 font-bold">Quick Links</h4>
+<ul class="space-y-3">
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Home</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Shop Plants</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Plant Gift Box</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Plant Stories</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">About Us</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Contact Us</a></li>
+</ul>
+</div>
+<!-- Customer Service -->
+<div class="col-span-1">
+<h4 class="text-label-md font-label-md uppercase tracking-widest mb-6 font-bold">Customer Service</h4>
+<ul class="space-y-3">
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">My Account</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Order Tracking</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Shipping &amp; Delivery</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">Returns &amp; Refunds</a></li>
+<li class=""><a class="text-on-primary/70 hover:text-tertiary-fixed-dim transition-colors text-body-md" href="#">FAQs</a></li>
+</ul>
+</div>
+<!-- Newsletter -->
+<div class="col-span-1">
+<h4 class="text-label-md font-label-md uppercase tracking-widest mb-6 font-bold">Let's Stay Connected</h4>
+<p class="text-body-md opacity-70 mb-6">Be the first to know about new plants, stories &amp; offers.</p>
+<form class="relative">
+<input class="w-full bg-on-primary/5 border-b border-on-primary/20 py-4 px-2 text-on-primary placeholder:text-on-primary/30 focus:outline-none focus:border-on-primary transition-colors" placeholder="Your email address" type="email"/>
+<button class="absolute right-0 top-1/2 -translate-y-1/2 text-on-primary hover:text-tertiary-fixed-dim transition-colors" type="submit">
+<span class="material-symbols-outlined">arrow_right_alt</span>
+</button>
+</form>
+</div>
+</div>
+<div class="border-t border-on-primary/10 py-10 px-margin-desktop text-center">
+<p class="text-label-sm font-label-sm opacity-50">© 2024 The Botanical Epistle. All rights reserved.</p>
+</div>
+</footer>
+<!-- Interaction Script -->
+<script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const header = document.querySelector('header');
+            
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 100) {
+                    header.classList.remove('bg-black/10');
+                    header.classList.add('bg-primary', 'shadow-xl');
+                } else {
+                    header.classList.add('bg-black/10');
+                    header.classList.remove('bg-primary', 'shadow-xl');
+                }
+            });
+
+            // Smooth appear for grid items
+            const observerOptions = {
+                threshold: 0.1
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100', 'translate-y-0');
+                        entry.target.classList.remove('opacity-0', 'translate-y-10');
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('section > div > div > div').forEach(item => {
+                item.classList.add('transition-all', 'duration-700', 'opacity-0', 'translate-y-10');
+                observer.observe(item);
+            });
+        });
+    </script>
+</body></html>
