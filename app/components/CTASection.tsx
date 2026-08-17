@@ -6,7 +6,7 @@ import Link from 'next/link';
 export default function CTSection() {
   return (
     <section
-      className='relative min-h-[400px] flex items-center overflow-hidden'
+      className='relative flex items-center overflow-hidden md:min-h-[400px]'
       aria-labelledby='cta-heading'
     >
       <div className='absolute inset-0 z-0' aria-hidden='true'>
@@ -20,7 +20,7 @@ export default function CTSection() {
         />
         <div className='absolute inset-0 bg-black/40' aria-hidden='true'></div>
       </div>
-      <div className='relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-center animate-fade-in-up'>
+      <div className='relative z-10 w-full max-w-container-max mx-auto px-margin-desktop text-center animate-fade-in-up py-16 md:py-0'>
         <span className='text-label-sm font-body font-semibold uppercase tracking-widest text-white/90 mb-4 block'>
           Ready to Begin Your Journey?
         </span>

@@ -2,27 +2,28 @@
 
 import Image from "next/image";
 import Link from "next/link";
+import { getPlantBySlug } from "../data/plants";
 
 const featuredStories = [
   {
-    name: "Monstera Deliciosa",
-    quote: "A symbol of longevity and good fortune. The 'Swiss Cheese' plant is a testament to natural resilience.",
-    care: { light: "Bright, indirect light", water: "Weekly", soil: "Well-draining aroid mix" },
-    image: "/assets/300.jpeg",
-    slug: "monstera-deliciosa",
+    name: "Arabian Jasmine",
+    quote: "A letter written in fragrance. I bloom quietly by day and release my sweetest scent after dusk, a reminder that patience has its own perfume.",
+    care: { light: "Full sun to bright indirect light", water: "Keep soil evenly moist", soil: "Rich, well-draining loamy soil" },
+    image: getPlantBySlug("arabian-jasmine")!.image,
+    slug: "arabian-jasmine",
   },
   {
-    name: "Peace Lily",
-    quote: "A plant that brings peace and harmony. Known for its elegant white spathes and air-purifying soul.",
-    care: { light: "Medium to bright, indirect light", water: "Keep soil moist", soil: "Rich, well-draining mix" },
-    image: "/assets/450.jpeg",
-    slug: "peace-lily",
+    name: "Rain Lily",
+    quote: "I am proof that beauty can arrive without warning. After the rain falls, I rise — a small, upward-facing hope you didn't know you were waiting for.",
+    care: { light: "Full sun to partial shade", water: "Regular during growing season", soil: "Well-draining sandy loam" },
+    image: getPlantBySlug("rain-lily")!.image,
+    slug: "rain-lily",
   },
   {
     name: "Snake Plant",
     quote: "Resilience personified. Thrives on neglect and purifies your air while you sleep.",
     care: { light: "Low to bright indirect light", water: "Every 2-3 weeks", soil: "Well-draining cactus mix" },
-    image: "/assets/500.jpeg",
+    image: getPlantBySlug("snake-plant")!.image,
     slug: "snake-plant",
   },
 ];
@@ -42,12 +43,12 @@ export default function LettersFromNature() {
             Every plant has a story. Read them.
           </p>
         </div>
-        <div className="bg-surface-container-lowest rounded-2xl p-8 lg:p-12">
+        <div className="bg-surface-container-lowest rounded-2xl p-5 md:p-8 lg:p-12">
           <div className="space-y-8">
             {featuredStories.map((story, index) => (
               <article
                 key={story.name}
-                className={`flex flex-col md:flex-row gap-8 p-6 bg-surface-container-low rounded-xl animate-fade-in-up border border-outline-variant/50 ${
+                className={`flex flex-col md:flex-row gap-8 p-4 md:p-6 bg-surface-container-low rounded-xl animate-fade-in-up border border-outline-variant/50 ${
                   index % 2 === 1 ? "md:flex-row-reverse" : ""
                 }`}
                 style={{ animationDelay: `${index * 100}ms` }}

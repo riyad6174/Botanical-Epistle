@@ -1,6 +1,7 @@
 "use client";
 
 import Image from "next/image";
+import Link from "next/link";
 
 const categories = [
   {
@@ -8,24 +9,28 @@ const categories = [
     description: "Bring nature inside",
     image: "/assets/indoor_plants.jpeg",
     alt: "A lush indoor plant with vibrant green leaves in a minimalist ceramic pot, soft natural lighting against a clean background.",
+    href: "/plants?category=Indoor",
   },
   {
     title: "Air Purifying",
     description: "Breathe fresh, live healthy",
     image: "/assets/air_purifyng.jpeg",
     alt: "A striking Sansevieria plant with tall architectural leaves in a modern interior setting, bright clear lighting highlighting leaf patterns.",
+    href: "/plants?category=Air+Purifying",
   },
   {
     title: "Low Maintenance",
     description: "Beautifully easy",
     image: "/assets/low_maintainance.jpeg",
     alt: "A collection of small succulents and hardy indoor plants on a rustic wooden shelf, warm golden lighting evoking cozy low-maintenance lifestyle.",
+    href: "/plants?category=Low+Maintenance",
   },
   {
     title: "Rare & Imported",
     description: "Unique & exclusive",
     image: "/assets/rare_imported.jpeg",
     alt: "A rare variegated Monstera Albo with stunning white and green leaves, crisp detailed lighting showcasing unique biological patterns.",
+    href: "/plants",
   },
 ];
 
@@ -46,9 +51,10 @@ export default function CategoryCards() {
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-gutter max-w-[1000px] mx-auto">
           {categories.map((category, index) => (
-            <article
+            <Link
               key={category.title}
-              className="card-category group cursor-pointer animate-fade-in-up"
+              href={category.href}
+              className="card-category group cursor-pointer animate-fade-in-up block"
               style={{ animationDelay: `${index * 100}ms` }}
             >
               <div className="aspect-[4/5] overflow-hidden mb-4 relative">
@@ -67,13 +73,13 @@ export default function CategoryCards() {
               <p className="text-body-md font-body text-secondary text-sm">
                 {category.description}
               </p>
-            </article>
+            </Link>
           ))}
         </div>
         <div className="mt-16 text-center animate-fade-in-up" style={{ animationDelay: "400ms" }}>
-          <button className="btn-primary px-10">
+          <Link href="/plants" className="btn-primary px-10 inline-block">
             SHOP ALL PLANTS
-          </button>
+          </Link>
         </div>
       </div>
     </section>

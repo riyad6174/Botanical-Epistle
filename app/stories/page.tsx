@@ -148,7 +148,7 @@ export default function StoriesPage() {
           {plantStories.map((story, index) => (
             <article
               key={story.name}
-              className={`flex flex-col md:flex-row gap-8 p-6 bg-surface-container-low rounded-2xl animate-fade-in-up border border-outline-variant/50 ${
+              className={`flex flex-col md:flex-row gap-8 p-4 md:p-6 bg-surface-container-low rounded-2xl animate-fade-in-up border border-outline-variant/50 ${
                 index % 2 === 1 ? "md:flex-row-reverse" : ""
               }`}
               style={{ animationDelay: `${index * 50}ms` }}

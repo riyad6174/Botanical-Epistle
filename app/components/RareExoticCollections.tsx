@@ -3,37 +3,12 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { useCart } from './CartContext';
+import { plants } from '../data/plants';
 
-const rarePlants = [
-  {
-    name: 'Monstera Albo Variegata',
-    image: '/assets/300.jpeg',
-    price: 350,
-    priceText: '350 TK',
-    slug: 'monstera-albo-variegata',
-  },
-  {
-    name: 'Philodendron Pink Princess',
-    image: '/assets/450.jpeg',
-    price: 450,
-    priceText: '450 TK',
-    slug: 'philodendron-pink-princess',
-  },
-  {
-    name: 'Anthurium Clarinervium',
-    image: '/assets/500.jpeg',
-    price: 550,
-    priceText: '550 TK',
-    slug: 'anthurium-clarinervium',
-  },
-  {
-    name: 'Alocasia Dragon Scale',
-    image: '/assets/650.jpeg',
-    price: 600,
-    priceText: '600 TK',
-    slug: 'alocasia-dragon-scale',
-  },
-];
+const featuredSlugs = ['lucky-bamboo', 'yellow-allamanda', 'variegated-rainbow-cactus', 'snow-anne-nerve-plant'];
+const rarePlants = featuredSlugs
+  .map((slug) => plants.find((p) => p.slug === slug))
+  .filter((p): p is (typeof plants)[number] => Boolean(p));
 
 export default function RareExoticCollections() {
   const { addToCart } = useCart();

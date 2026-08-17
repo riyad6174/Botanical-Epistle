@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /c/Users/Riyad/AppData/Local/Temp/claude/e--botanical-epistle/8c0c97b1-4bae-4909-9e0c-cb247c1eab44/scratchpad/pw)",
+      "Read(//c/Users/Riyad/AppData/Local/Temp/claude/e--botanical-epistle/8c0c97b1-4bae-4909-9e0c-cb247c1eab44/scratchpad/**)",
+      "Bash(npm install *)",
+      "Read(//tmp/**)",
+      "Bash(cd /c/Users/Riyad/AppData/Local/Temp/claude/e--botanical-epistle/8c0c97b1-4bae-4909-9e0c-cb247c1eab44/scratchpad/pw && npx playwright install chromium --with-deps 2>&1 | tail -30)",
+      "Read(//c/Users/Riyad/AppData/Local/Temp/claude/e--botanical-epistle/8c0c97b1-4bae-4909-9e0c-cb247c1eab44/scratchpad/pw/**)",
+      "Bash(ls -la /c/Users/Riyad/AppData/Local/ms-playwright 2>&1)",
+      "Read(//c/Users/Riyad/AppData/Local/ms-playwright/**)",
+      "Bash(npm run *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3002/)"
+    ]
+  }
+}

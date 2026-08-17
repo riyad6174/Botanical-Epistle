@@ -484,4 +484,11 @@
       transform: translateY(0);
     }
   }
+
+  @media (max-width: 768px) {
+    .px-margin-desktop {
+      padding-left: var(--spacing-margin-mobile);
+      padding-right: var(--spacing-margin-mobile);
+    }
+  }
 }

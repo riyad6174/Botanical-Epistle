@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Playfair_Display, Poppins } from "next/font/google";
 import { CartProvider } from "./components/CartContext";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
 import "./globals.css";
 
 const playfairDisplay = Playfair_Display({
@@ -50,7 +52,11 @@ export default function RootLayout({
         />
       </head>
       <body className="min-h-full flex flex-col bg-background text-on-surface font-body selection:bg-primary-fixed selection:text-on-primary-fixed">
-        <CartProvider>{children}</CartProvider>
+        <CartProvider>
+          <Header />
+          <main className="flex-1 pt-20">{children}</main>
+          <Footer />
+        </CartProvider>
       </body>
     </html>
   );

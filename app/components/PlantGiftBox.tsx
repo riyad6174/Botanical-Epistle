@@ -83,8 +83,8 @@ export default function PlantGiftBox() {
             moments.
           </p>
         </div>
-        <div className='bg-surface-container-low rounded-2xl p-8 lg:p-12'>
-          <div className='grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center'>
+        <div className='bg-surface-container-low rounded-2xl p-5 md:p-8 lg:p-12'>
+          <div className='grid grid-cols-1 lg:grid-cols-2 gap-8 md:gap-12 lg:gap-16 items-center'>
             <div
               ref={containerRef}
               className='relative overflow-hidden animate-fade-in-up'
@@ -138,7 +138,7 @@ export default function PlantGiftBox() {
             </div>
 
             <div className='flex flex-col animate-fade-in-up' style={{ animationDelay: '100ms' }}>
-              <div className='space-y-10'>
+              <div className='space-y-6 md:space-y-10'>
                 {steps.map((step, index) => (
                   <div
                     key={step.title}

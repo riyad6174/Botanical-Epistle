@@ -30,7 +30,7 @@ export default function AboutPage() {
                 sizes="(max-width: 1024px) 100vw, 50vw"
               />
             </div>
-            <div className="absolute -bottom-6 -right-6 md:-bottom-10 md:-right-10 bg-white/95 backdrop-blur-sm rounded-2xl p-6 max-w-xs border border-outline-variant/30 shadow-xl">
+            <div className="absolute bottom-2 right-2 md:-bottom-10 md:-right-10 bg-white/95 backdrop-blur-sm rounded-2xl p-6 max-w-xs border border-outline-variant/30 shadow-xl">
               <h3 className="text-headline-sm font-heading text-primary mb-2">10,000+</h3>
               <p className="text-body-md text-secondary">Plants Delivered</p>
             </div>
@@ -55,7 +55,7 @@ export default function AboutPage() {
               desc: "We're here for your plant's entire journey — from unboxing to thriving maturity.",
             },
           ].map((item, idx) => (
-            <div key={item.title} className="bg-surface-container-low rounded-2xl p-8 border border-outline-variant/30 animate-fade-in-up text-center" style={{ animationDelay: `${idx * 100}ms` }}>
+            <div key={item.title} className="bg-surface-container-low rounded-2xl p-5 md:p-8 border border-outline-variant/30 animate-fade-in-up text-center" style={{ animationDelay: `${idx * 100}ms` }}>
               <div className="w-16 h-16 mx-auto mb-4 flex items-center justify-center bg-primary/10 rounded-xl text-primary">
                 <span className="material-symbols-outlined text-3xl">{item.icon}</span>
               </div>
@@ -65,7 +65,7 @@ export default function AboutPage() {
           ))}
         </div>
 
-        <div className="bg-surface-container-low rounded-2xl p-8 md:p-16 text-center animate-fade-in-up">
+        <div className="bg-surface-container-low rounded-2xl p-5 md:p-16 text-center animate-fade-in-up">
           <h2 className="text-headline-md font-heading text-primary mb-6">Ready to Start Your Plant Journey?</h2>
           <p className="text-script text-secondary mb-8 max-w-xl mx-auto">Discover plants that bring beauty, meaning, and memories into your life.</p>
           <a href="/plants" className="btn-primary px-10 inline-block">EXPLORE OUR COLLECTION</a>

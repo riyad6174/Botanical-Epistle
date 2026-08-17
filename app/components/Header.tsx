@@ -19,6 +19,7 @@ export default function Header() {
     const handleScroll = () => {
       setScrolled(window.scrollY > 100);
     };
+    handleScroll();
     window.addEventListener("scroll", handleScroll);
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -28,7 +29,7 @@ export default function Header() {
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         scrolled
           ? "bg-primary shadow-xl"
-          : "bg-white/10 backdrop-blur-md"
+          : "bg-primary/60 backdrop-blur-md border-b border-on-primary/10"
       }`}
       role="banner"
     >
@@ -68,7 +69,7 @@ export default function Header() {
             >
               <span className="material-symbols-outlined text-xl">shopping_bag</span>
               {totalItems > 0 && (
-                <span className="absolute -top-1 -right-1 w-5 h-5 bg-primary text-on-primary text-xs font-bold rounded-full flex items-center justify-center">
+                <span className="absolute -top-1 -right-1 w-5 h-5 bg-error text-on-error text-xs font-bold rounded-full flex items-center justify-center ring-2 ring-on-primary/90">
                   {totalItems > 99 ? "99+" : totalItems}
                 </span>
               )}
