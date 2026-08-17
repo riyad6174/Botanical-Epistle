@@ -4,6 +4,7 @@ import GiftCTA from "./components/GiftCTA";
 import RareExoticCollections from "./components/RareExoticCollections";
 import PlantGiftBox from "./components/PlantGiftBox";
 import LettersFromNature from "./components/LettersFromNature";
+import SeedToGrowCup from "./components/SeedToGrowCup";
 import CTASection from "./components/CTASection";
 
 export default function Home() {
@@ -15,6 +16,7 @@ export default function Home() {
       <RareExoticCollections />
       <PlantGiftBox />
       <LettersFromNature />
+      <SeedToGrowCup />
       <CTASection />
     </>
   );
